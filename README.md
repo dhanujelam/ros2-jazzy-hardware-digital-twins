@@ -10,7 +10,7 @@ Two **ROS2 Jazzy** hardware-in-the-loop projects connecting physical **Arduino U
 1. **Servo Motor Digital Twin (`servo_digital_twin/`):** Custom Python GUI (`0°`, `90°`, `180°` presets + continuous slider) driving a physical servo motor (`C++`) and publishing synchronized `/joint_states` to RViz.
 2. **Real-Time Ultrasonic Distance Publisher (`ultrasonic_topic_monitor/`):** Streams `HC-SR04` distance readings over Serial into a ROS2 publisher-subscriber topic (`/ultrasonic/distance_cm`).
 
-> **Provenance Note:** Recreated reference codebase matching the ROS2 Jazzy projects showcased on LinkedIn (`Ubuntu Linux` + `Arduino Uno` + `Serial`).
+> **Provenance & Training:** Recreated reference codebase matching the ROS2 Jazzy projects showcased on LinkedIn (`Ubuntu Linux` + `Arduino Uno` + `Serial`). Supported by hands-on completion of the **IoT-Robotics-ROS 2-Day Workshop** (`Vol. 28`, **Techobytes Technologies × eDC IIT Delhi**, `Jul 11–12, 2026`, venue: IITMRP Chennai · ID: `TB-TWS'26-VOL-28-ROS-023`).
 
 ---
 
